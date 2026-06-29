@@ -1,0 +1,714 @@
+/* Default CSS Code */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+}
+
+:focus * {
+    outline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span,
+li,
+button {
+    font-size: inherit;
+    font-weight: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    font-family: "Jost", sans-serif;
+    text-decoration: none;
+    color: #000;
+}
+
+input {
+    width: 100%;
+}
+
+img,
+svg {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+/* 
+
+font-family: "Realce";
+font-family: "Mentimun";
+font-family: "Jost", sans-serif;
+
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: 66px;
+    line-height: 1;
+}
+
+h1,
+h2,
+h4,
+h5,
+h6 {
+    font-family: "Realce";
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-family: "Mentimun";
+    font-weight: 400;
+}
+
+.goody-font--20 {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.goody-font--24 {
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.goody-font--32 {
+    font-size: 32px;
+    line-height: 1;
+}
+
+.goody-font--40 {
+    font-size: 36px;
+    line-height: 1;
+}
+
+.goody-font--20 {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.goody-font--80 {
+    font-size: 80px;
+    line-height: 1;
+}
+
+.goody-font--140 {
+    font-size: 110px;
+    line-height: 1;
+}
+
+.goody-subtitle {
+    font-size: 28px;
+    line-height: 1;
+    color: #e65222;
+}
+
+/* Bootstrap Container */
+/* @media (min-width: 1400px) {
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1544px;
+    }
+} */
+
+main {
+    margin-top: 124px;
+}
+
+body {
+    font-family: "Jost", sans-serif;
+    background: #ffffe5;
+    color: #000000;
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+
+/* Default CSS Code */
+
+/* Reusable Code */
+
+.goody-cards-grid {
+    --bs-gutter-x: 32px;
+    --bs-gutter-y: 32px;
+}
+
+.goody-shadow {
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0 0 #000;
+}
+
+.goody-shadow--sm {
+    border: 2px solid #000;
+    box-shadow: 2px 2px 0 0 #000;
+}
+
+.goody-shadow--white {
+    border: 2px solid #fff;
+    box-shadow: 4px 4px 0 0 #fff;
+}
+
+.goody-btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.goody-btn {
+    font-family: "Jost", sans-serif;
+    width: fit-content;
+    padding: 16px 40px;
+    height: 56px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 12px;
+    font-size: 18px;
+    line-height: 1;
+    text-transform: capitalize;
+    font-weight: 500;
+    background: #e65222;
+    color: #fff;
+    border-radius: 80px;
+    -webkit-border-radius: 80px;
+    -moz-border-radius: 80px;
+    -ms-border-radius: 80px;
+    -o-border-radius: 80px;
+    transition: all 0.25s ease-in-out;
+    -webkit-transition: all 0.25s ease-in-out;
+    -moz-transition: all 0.25s ease-in-out;
+    -ms-transition: all 0.25s ease-in-out;
+    -o-transition: all 0.25s ease-in-out;
+    border: 2px solid #000;
+    box-shadow: 2px 2px 0 0 #000;
+}
+
+.goody-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.goody-btn span {
+    flex: 1;
+}
+
+.goody-btn:hover {
+    background: #d73c08;
+}
+
+.goody-btn--yellow {
+    background: #ffff00;
+    color: #000;
+}
+
+.goody-btn--yellow:hover {
+    background: #e5e500;
+}
+
+.goody-content-center {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.goody-section-content h2 {
+    margin-top: 24px;
+    text-transform: uppercase;
+}
+
+.goody-section-content p {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 16px;
+}
+
+.goody-section-content .goody-btn {
+    margin-top: 24px;
+}
+
+.goody-section-content__list {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.goody-section-content__list-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 32px;
+    background: #ffffe5;
+    border-radius: 80px;
+    -webkit-border-radius: 80px;
+    -moz-border-radius: 80px;
+    -ms-border-radius: 80px;
+    -o-border-radius: 80px;
+}
+
+.goody-section-content__list-item img {
+    width: 24px;
+    height: 24px;
+}
+
+.goody-section-content__list-item span,
+.goody-section-content__list-item a {
+    flex: 1;
+}
+
+.goody-section-content__list-item a:hover {
+    text-decoration: underline;
+}
+
+.goody-round-bg-parent {
+    position: relative;
+}
+
+.goody-round-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 10;
+}
+
+.goody-round-bg-parent .container {
+    position: relative;
+    z-index: 20;
+}
+
+/* Reusable Code */
+
+/* Header Area */
+
+.goody-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    padding-top: 24px;
+}
+
+.goody-header .navbar {
+    background: #fff;
+    padding: 12px 30px;
+    border: 2px solid #000;
+    border-radius: 500px;
+    -webkit-border-radius: 500px;
+    -moz-border-radius: 500px;
+    -ms-border-radius: 500px;
+    -o-border-radius: 500px;
+}
+
+.goody-header .navbar-brand {
+    width: fit-content;
+    height: 56px;
+}
+
+.goody-header .navbar-nav {
+    gap: 24px;
+}
+
+.goody-header .nav-link {
+    font-size: 18px;
+    padding: 0 !important;
+    color: #000;
+}
+
+.goody-header .nav-link:hover {
+    color: #ef3e33;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    color: #ef3e33;
+}
+
+/* Header Area */
+
+/* Hero Area */
+
+.goody-hero {
+    overflow: hidden;
+}
+
+.goody-hero-main {
+    position: relative;
+    padding-top: 80px;
+    padding-bottom: 200px;
+}
+
+.goody-hero-main .container {
+    position: relative;
+    z-index: 30;
+}
+
+.goody-hero__image {
+    position: absolute;
+    z-index: 10;
+}
+
+.goody-hero__image--left {
+    bottom: -150px;
+    left: -468px;
+    width: 1126px;
+    height: 750px;
+}
+
+.goody-hero__image--right {
+    bottom: -227px;
+    right: -380px;
+    width: 1020px;
+    height: 904px;
+}
+
+.goody-hero__content {
+    text-align: center;
+    max-width: 1260px;
+}
+
+.goody-hero__logo {
+    width: 100%;
+    height: 180px;
+}
+
+.goody-hero h3 {
+    margin-top: 24px;
+}
+
+.goody-hero h1 {
+    text-transform: uppercase;
+    margin-top: 24px;
+}
+
+.goody-hero h1 span {
+    display: block;
+}
+
+.goody-hero p {
+    margin-top: 6px;
+    max-width: 820px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.goody-hero .goody-btns {
+    margin-top: 24px;
+}
+
+/* Hero Area */
+
+/* Goody Opening */
+
+.goody-opening {
+    position: relative;
+    height: 830px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.goody-opening .container {
+    position: relative;
+    z-index: 20;
+}
+
+.goody-opening__card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 28px;
+    background: #fff;
+    color: #000;
+    padding: 24px;
+    border-radius: 32px;
+    -webkit-border-radius: 32px;
+    -moz-border-radius: 32px;
+    -ms-border-radius: 32px;
+    -o-border-radius: 32px;
+}
+
+.goody-opening__card--yellow {
+    background: #ffff00;
+}
+
+.goody-opening__card--black {
+    background: #000;
+    color: #fff;
+}
+
+.goody-opening__card--yellow-mute {
+    background: #ffffe5;
+}
+
+.goody-opening__card h4 {
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.goody-opening__card-descs p {
+    letter-spacing: -1px;
+}
+
+.goody-opening__lines p {
+    margin-bottom: 16px;
+}
+
+.goody-opening__lines p:last-of-type {
+    margin-bottom: 0;
+}
+
+.goody-opening__phone a {
+    color: #fff;
+}
+
+.goody-opening__phone a:hover {
+    text-decoration: underline;
+}
+
+.goody-opening__card--black .goody-btn {
+    border: 2px solid #fff;
+    box-shadow: 2px 2px 0 0 #fff;
+}
+
+/* Goody Opening */
+
+/* Featured Food */
+.goody-featured {
+    padding: 140px 0;
+}
+
+.goody-section-content--featured p {
+    max-width: 1000px;
+}
+
+.goody-food-cards {
+    margin-top: 80px;
+}
+
+.goody-food-card {
+    height: 100%;
+}
+
+.goody-food-card__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 740/550;
+    object-fit: cover;
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+}
+
+.goody-food-card__content {
+    padding-top: 32px;
+}
+
+.goody-food-card__content p {
+    margin-top: 16px;
+}
+
+.goody-food-card__content .goody-btn {
+    margin-top: 24px;
+}
+
+/* Featured Food */
+
+/* Story Area */
+.goody-story {
+    position: relative;
+    min-height: 1218px;
+    padding: 200px 0;
+}
+
+.goody-story__layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 90px;
+}
+
+.goody-story__content {
+    flex: 1;
+}
+
+.goody-story__images {
+    width: 100%;
+    max-width: 580px;
+}
+
+.goody-story__content h2,
+.goody-story__content h3,
+.goody-story__content p {
+    color: #fff;
+}
+
+.goody-story__images {
+    position: relative;
+}
+
+.goody-story__image {
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+}
+
+.goody-story__image1 {
+    top: -60px;
+    left: 0;
+    transform: rotate(-6deg);
+    -webkit-transform: rotate(-6deg);
+    -moz-transform: rotate(-6deg);
+    -ms-transform: rotate(-6deg);
+    -o-transform: rotate(-6deg);
+}
+
+.goody-story__image2 {
+    top: 225px;
+    right: -108px;
+    transform: rotate(6deg);
+    -webkit-transform: rotate(6deg);
+    -moz-transform: rotate(6deg);
+    -ms-transform: rotate(6deg);
+    -o-transform: rotate(6deg);
+}
+
+/* Story Area */
+
+/* Cooking Area */
+
+.goody-cooking {
+    padding: 140px 0;
+}
+
+.goody-section-content--cooking p {
+    max-width: 740px;
+}
+
+/* Cooking Area */
+
+/* Media Area */
+
+.goody-media {
+    position: relative;
+    min-height: 1480px;
+    padding: 200px 0;
+}
+
+.goody-section-content--media,
+.goody-section-content--media h3 {
+    color: #fff;
+}
+
+.goody-section-content--media p {
+    max-width: 1000px;
+}
+
+.goody-media__main {
+    margin-top: 80px;
+}
+
+.goody-media__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1520/650;
+    object-fit: cover;
+    border-radius: 40px;
+    -webkit-border-radius: 40px;
+    -moz-border-radius: 40px;
+    -ms-border-radius: 40px;
+    -o-border-radius: 40px;
+}
+
+/* Media Area */
+
+/* Visit Area */
+
+.goody-visit {
+    padding: 140px 0;
+}
+
+.goody-visit__layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 90px;
+}
+
+.goody-visit__map {
+    width: 100%;
+    max-width: 650px;
+}
+
+.goody-visit__content {
+    flex: 1;
+}
+
+.goody-visit--list .goody-section-content__list-item {
+    background: #fff;
+}
+
+.goody-visit__map {
+    position: relative;
+    width: 100%;
+    height: 700px;
+    overflow: hidden;
+    border: 2px solid #000;
+    border-radius: 28px;
+    -webkit-border-radius: 28px;
+    -moz-border-radius: 28px;
+    -ms-border-radius: 28px;
+    -o-border-radius: 28px;
+}
+
+.goody-visit__map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* Visit Area */
